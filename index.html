@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Torna-lo responsivo, basicamente adaptar-se a difentes tamanhos de telas -->
+    <title> JM | Travel Website </title>
+
+    <script src="https://unpkg.com/feather-icons"></script> <!-- Script Icons -->
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header e Navbar -->
+    <header>
+        <video autoplay muted loop id="background-video">
+            <source src="Imagens/bgvid.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+        </video>
+        
+        <nav>
+            <p> JM Travel Website </p>
+            <ul> 
+                <li><a href="#home"> Início </a></li>
+                <li><a href="#pacotes"> Pacotes </a></li>
+                <li><a href="#servicos"> Serviços </a></li>
+                <li><a href="#contacto"> Contactos </a></li>
+            </ul>
+        </nav>
+
+        <div id="home" class="header-content">
+            <h1> Viaje, Explore, Viva </h1>
+            <p> Na JM Travel, realizamos as viagens dos seus sonhos com pacotes
+                personalizados e total suporte.
+                Explore o mundo com conforto e segurança. 
+            </p>
+        </div>
+    </header>
+
+    <!-- Pacotes de Viagem -->
+     <section id="pacotes" class="pacotes">
+        <h1 class="pacotes-title"> Pacotes de Viagem </h1>
+        <div class="pacotes-cards">
+        <!-- Card 1 -->
+        <div class="card" data-pacote="singapura"> <!-- datapacote foi criado porcausa do modal ser dinâmico, funciona tipo switch mas usando js -->
+            <!-- Tag Promoção -->
+            <div class="card-tag card-tag-top">
+                <p> Promoção </p>
+            </div>
+            <!-- Tag Preço -->
+            <div class="card-tag card-tag-bottom">
+                <p> 1500EU </p>
+            </div>
+            <img class="card-image" src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?q=80&w=1052&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="singapura">
+            <div class="card-content">
+                <h1> Pacote 1 Semana, Hotel Premium </h1>
+                <ul>
+                    <li><i data-feather="coffee"></i> Pequeno Almoço Incluído </li>
+                    <li><i data-feather="wifi"></i> Wi-FI Grátis </li>
+                    <li><i data-feather="film"></i> Cinema Interior </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card" data-pacote="budapeste"> <!-- datapacote foi criado porcausa do modal ser dinâmico, funciona tipo switch mas usando js -->
+            <!-- Tag Promoção -->
+            <div class="card-tag card-tag-top">
+                <p> Promoção </p>
+            </div>
+            <!-- Tag Preço -->
+            <div class="card-tag card-tag-bottom">
+                <p> 900EU </p>
+            </div>
+            <img class="card-image" src="https://images.unsplash.com/photo-1541343672885-9be56236302a?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="budapeste">
+            <div class="card-content">
+                <h1> Pacote 4 Dias em Budapeste </h1>
+                <ul>
+                    <li><i data-feather="book"></i> Biblioteca Interior </li>
+                    <li><i data-feather="wifi"></i> Wi-FI Grátis </li>
+                    <li><i data-feather="briefcase"></i> Sala de Reuniões </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card" data-pacote="toronto"> <!-- datapacote foi criado porcausa do modal ser dinâmico, funciona tipo switch mas usando js -->
+            <!-- Tag Promoção -->
+            <div class="card-tag card-tag-top">
+                <p> Últimas Oportunidades </p>
+            </div>
+            <!-- Tag Preço -->
+            <div class="card-tag card-tag-bottom">
+                <p> 1800EU </p>
+            </div>
+            <img class="card-image" src="https://plus.unsplash.com/premium_photo-1694475481348-7cbe417be129?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="canada">
+            <div class="card-content">
+                <h1> Pacote 4 Noites em Toronto </h1>
+                <ul>
+                    <li><i data-feather="coffee"></i> Pequeno Almoço Incluído </li>
+                    <li><i data-feather="wifi"></i> Wi-FI Grátis </li>
+                    <li><i data-feather="briefcase"></i> Sala de Reuniões </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card" data-pacote="varsovia"> <!-- datapacote foi criado porcausa do modal ser dinâmico, funciona tipo switch mas usando js -->
+            <!-- Tag Promoção -->
+            <div class="card-tag card-tag-top">
+                <p> Boa Oportunidade </p>
+            </div>
+            <!-- Tag Preço -->
+            <div class="card-tag card-tag-bottom">
+                <p> 1500EU </p>
+            </div>
+            <img class="card-image" src="https://images.unsplash.com/photo-1696411562072-d5fc775e1e2d?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="polonia">
+            <div class="card-content">
+                <h1> Pacote 5 Noites em Varsóvia </h1>
+                <ul>
+                    <li><i data-feather="shield"></i> Parque Privativo </li>
+                    <li><i data-feather="wifi"></i> Wi-FI Grátis </li>
+                    <li><i data-feather="briefcase"></i> Sala de Reuniões </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="card" data-pacote="casablanca"> <!-- datapacote foi criado porcausa do modal ser dinâmico, funciona tipo switch mas usando js -->
+            <!-- Tag Promoção -->
+            <div class="card-tag card-tag-top">
+                <p> Boa Oportunidade </p>
+            </div>
+            <!-- Tag Preço -->
+            <div class="card-tag card-tag-bottom">
+                <p> 1200EU </p>
+            </div>
+            <img class="card-image" src="https://images.unsplash.com/photo-1538230575309-59dfc388ae36?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="marrocos">
+            <div class="card-content">
+                <h1> Pacote 5 Noites em Casablanca </h1>
+                <ul>
+                    <li><i data-feather="coffee"></i> Restaurante e Bar </li>
+                    <li><i data-feather="wifi"></i> Wi-FI Grátis </li>
+                    <li><i data-feather="briefcase"></i> Sala de Reuniões </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="card" data-pacote="tenerife"> <!-- datapacote foi criado porcausa do modal ser dinâmico, funciona tipo switch mas usando js -->
+            <!-- Tag Promoção -->
+            <div class="card-tag card-tag-top">
+                <p> Boa Oportunidade </p>
+            </div>
+            <!-- Tag Preço -->
+            <div class="card-tag card-tag-bottom">
+                <p> 1800EU </p>
+            </div>
+            <img class="card-image" src="https://images.unsplash.com/photo-1727799666671-01940d3955eb?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="espanha">
+            <div class="card-content">
+                <h1> Pacote 5 Noites em Tenerife </h1>
+                <ul>
+                    <li><i data-feather="coffee"></i> Restaurante e Bar </li>
+                    <li><i data-feather="wifi"></i> Wi-FI Grátis </li>
+                    <li><i data-feather="droplet"></i> Piscina </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Modal de Reserva -->
+        <div id="modal-reserva" class="modal">
+            <div class="modal-content">
+                <span class="close-btn"> &times; </span>
+                <h2> Reserva de Pacote </h2>
+            <div id="modal-pacote-info">
+            <!-- Mini Galeria com 4 imagens -->
+            <div id="mini-galeria">
+                <h3> Mini Galeria: </h3>
+                <div class="galeria-imagens">
+                    <img src="imagem1.jpg" alt="Imagem 1" class="galeria-img" onclick="aumentarImagem(this)">
+                    <img src="imagem2.jpg" alt="Imagem 2" class="galeria-img" onclick="aumentarImagem(this)">
+                    <img src="imagem3.jpg" alt="Imagem 3" class="galeria-img" onclick="aumentarImagem(this)">
+                    <img src="imagem4.jpg" alt="Imagem 4" class="galeria-img" onclick="aumentarImagem(this)">
+                </div>
+            </div>
+
+            <!-- Descrição da Cidade -->
+            <div id="descricao-cidade">
+                <h3> Sobre a Cidade: </h3>
+                <p> A cidade de [Nome da Cidade] é conhecida por suas belas paisagens e rica história.
+                    Com pontos turísticos incríveis, restaurantes deliciosos e uma cultura vibrante,
+                    é o destino perfeito para quem busca uma experiência única.
+                </p>
+            </div>
+
+            <!-- O que fazer nas Proximidades -->
+            <div id="proximidades">
+                <h3> O que fazer nas proximidades? </h3>
+                <ul>
+                    <li> Visitar o [Ponto Turístico 1] </li>
+                    <li> Explorar o [Ponto Turístico 2] </li>
+                    <li> Ir ao [Museu ou Parque] para um dia de lazer </li>
+                    <li> Desfrutar de uma experiência gastronômica em [Restaurante ou Mercado local] </li>
+                </ul>
+            </div>
+        </div>
+
+        <form id="form-reserva">
+            <label for="checkin"> Data de Check-in: </label>
+            <input type="date" id="checkin" name="checkin" required>
+
+            <label for="checkout"> Data de Check-out: </label>
+            <input type="date" id="checkout" name="checkout" required>
+
+            <label for="pessoas"> Número de Pessoas: </label>
+            <input type="number" id="pessoas" name="pessoas" min="1" required>
+
+            <button type="button"> Reservar </button>
+        </form>
+    </div>
+</div>
+    </div>
+    </section>
+
+     <!-- Serviços -->
+     <section id="servicos" class="servicos">
+        <h1 class="servicos-title"> Serviços </h1>
+            <div class="servicos-cards">
+            <div class="card">
+                <i data-feather="navigation"></i>
+                <div class="card-content">
+                    <h3> Aluguer de Veículos </h3>
+                    <p> Para os clientes que gostam de liberdade e explorar sozinhos, oferecemos
+                    um serviço de aluguer de veículos com preços em conta.
+                    </p>
+                </div>
+            </div>   
+
+            <div class="card">
+                <i data-feather="map"></i>
+                <div class="card-content">
+                    <h3> Visitas Guiadas </h3>
+                    <p> Visitas guiadas com a presença de um guia, que fornece informações
+                    sobre os locais visitados, enriquecendo a experiência com explicações
+                    sobre a história, cultura ou outros aspetos importantes do local a visitar.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <i data-feather="camera"></i>
+                <div class="card-content">
+                    <h3> Registo Fotográfico </h3>
+                    <p> Poderá contar com os nossos fotografos que irão tratar da captura de
+                    imagens através de uma câmera para documentar, recordar
+                    ou expressar visualmente o momento, evento ou tema específico
+                    durante a sua visita. 
+                    </p>
+                </div>
+            </div>
+            </div>
+     </section>
+
+     <!-- Contactos -->
+     <section id="contacto" class="contacto">
+        <div class="contacto-card">
+            <h1> Entre em Contacto </h1>
+            <ul>
+                <li><i data-feather="map"></i> Praça Marquês de Marialva - Cantanhede </li>
+                <li><i data-feather="send"></i> jm.travel@gmail.com </li>
+                <li><i data-feather="smartphone"></i> 967484736 </li>
+            </ul>
+        </div>
+        <div id="map">
+            <iframe src="https://www.google.com/maps/d/embed?mid=1gzpXeqkdSSh_gYcPNTw_JuTw7hMTFgI&ehbc=2E312F&noprof=1" width="100%" height="100%"></iframe>
+        </div>
+     </section>
+
+     <!-- Rodapé -->
+    <footer class="rodape">
+        <div class="quick-links">
+            <h3> Links Rápidos </h3>
+                <ul>
+                    <li><a href="#home"> Início </a></li>
+                    <li><a href="#pacotes"> Pacotes de Viagem </a></li>
+                    <li><a href="#servicos"> Serviços </a></li>
+                    <li><a href="#conctato"> Contacto </a></li>
+                </ul>
+        </div>
+
+        <div class="social-media">
+            <h3> Redes Sociais </h3>
+                <ul>
+                    <li><a href="https://www.facebook.com" target="_blank"><i data-feather="facebook"></i></a> Facebook </li>
+                    <li><a href="https://www.instagram.com" target="_blank"><i data-feather="instagram"></i></a> Instagram </li>
+                </ul>
+        </div>
+
+        <div class="copyright">
+            <p> &copy; 2025 JM Travel Website. Todos os direitos reservados. </p>
+        </div>
+    </footer>
+
+
+     <!-- Carregar a página com os icones, smooth scrooling e modal message -->
+     <script>
+        feather.replace();
+    
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+    
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    
+        // Aumentar Imagens do Modal
+        function aumentarImagem(img) {
+            // Esconde o modal antes de mostrar a imagem ampliada
+            var modal = document.createElement("div");
+            modal.style.position = "fixed";
+            modal.style.top = "0";
+            modal.style.left = "0";
+            modal.style.width = "100%";
+            modal.style.height = "100%";
+            modal.style.backgroundColor = "rgba(0, 0, 0, 0.7)";
+            modal.style.display = "flex";
+            modal.style.alignItems = "center";
+            modal.style.justifyContent = "center";
+            modal.onclick = function () {
+                document.body.removeChild(modal);
+            };
+    
+            var imgElement = document.createElement("img");
+            imgElement.src = img.src;
+            imgElement.style.maxWidth = "90%";
+            imgElement.style.maxHeight = "90%";
+            imgElement.style.objectFit = "contain";
+            
+            modal.appendChild(imgElement);
+            document.body.appendChild(modal);
+    
+            // Fecha o modal de reserva quando a imagem for ampliada
+            var modalReserva = document.getElementById("modal-reserva");
+            modalReserva.style.display = "none";
+        }
+    
+        // Mapeamento das informações dos pacotes
+        const pacotesInfo = {
+            singapura: {
+                galeria: ["Imagens/singapura1.jpg", "Imagens/singapura2.jpg", "Imagens/singapura3.jpg", "Imagens/singapura4.jpg"],
+                descricao: "Singapura é conhecida pela sua arquitetura futurista e jardins deslumbrantes. Um destino que combina tradição e modernidade.",
+                proximidades: [
+                    "Visite o Garden by The Bay.",
+                    "Explore a Marina Bay Sands.",
+                    "Vá ao Zoo de Singapura.",
+                    "Desfrute da culinária local no Hawker Centre."
+                ]
+            },
+    
+            budapeste: {
+                galeria: ["Imagens/budapeste1.jpg", "Imagens/budapeste2.jpg", "Imagens/budapeste3.jpg", "Imagens/budapeste4.jpg"],
+                descricao: "Budapeste, a capital da Hungria, é famosa pelos seus banhos termais, arquitetura barroca e uma vida noturna sem igual na Europa.",
+                proximidades: [
+                    "Visite o Parlamento Húngaro.",
+                    "Faça um cruzeiro no Rio Danúbio.",
+                    "Explore o Bastião dos Pescadores.",
+                    "Não perca o Mercado Central de Budapeste."
+                ]
+            },
+    
+            toronto: {
+                galeria: ["Imagens/toronto1.jpg", "Imagens/toronto2.jpg", "Imagens/toronto3.jpg", "Imagens/toronto4.jpg"],
+                descricao: "Toronto é uma metrópole multicultural e vibrante, famosa pela sua arquitetura moderna, museus e culinária diversificada.",
+                proximidades: [
+                    "Visite a Canadian National Tower.",
+                    "Explore a fabulosa Ilha de Toronto.",
+                    "Passeie pelo Distillery District.",
+                    "Vá ao Royal Ontario Museum."
+                ]
+            },
+    
+            varsovia: {
+                galeria: ["Imagens/varsovia1.jpg", "Imagens/varsovia2.jpg", "Imagens/varsovia3.jpg", "Imagens/varsovia4.jpg"],
+                descricao: "Varsóvia, a capital da Polônia, é rica em história e cultura, com muitos museus e monumentos históricos.",
+                proximidades: [
+                    "Visite o Castelo Real de Varsóvia.",
+                    "Explore o Parque Łazienki.",
+                    "Não perca o Museu da Revolta de Varsóvia.",
+                    "Desfrute de um café na Cidade Velha."
+                ]
+            },
+    
+            casablanca: {
+                galeria: ["Imagens/casablanca1.jpg", "Imagens/casablanca2.jpg", "Imagens/casablanca3.jpg", "Imagens/casablanca4.jpg"],
+                descricao: "Casablanca é uma cidade dinâmica e cosmopolita em Marrocos, famosa pela sua arquitetura art déco e pela sua rica cultura.",
+                proximidades: [
+                    "Visite a Mesquita Hassan II.",
+                    "Explore a medina de Casablanca.",
+                    "Vá ao Mercado Central.",
+                    "Passeie pela Corniche."
+                ]
+            },
+    
+            tenerife: {
+                galeria: ["Imagens/tenerife1.jpg", "Imagens/tenerife2.jpg", "Imagens/tenerife3.jpg", "Imagens/tenerife4.jpg"],
+                descricao: "Tenerife é uma ilha deslumbrante nas Canárias, famosa pelas suas praias, paisagens vulcânicas e clima ameno.",
+                proximidades: [
+                    "Visite o Parque Nacional do Teide.",
+                    "Explore o Siam Park.",
+                    "Passeie pela cidade de La Laguna.",
+                    "Desfrute das praias de Costa Adeje."
+                ]
+            }
+        };
+    
+        // Modal
+        const modal = document.getElementById("modal-reserva");
+        const closeModal = document.querySelector(".close-btn");
+        const cards = document.querySelectorAll(".pacotes .card");
+    
+        // Abre o modal e preenche com as informações do pacote
+        cards.forEach(card => {
+            card.addEventListener('click', () => {
+                const pacoteId = card.getAttribute('data-pacote');
+                const info = pacotesInfo[pacoteId];
+
+                // Preenche a mini galeria
+                const galeriaContainer = document.querySelector("#mini-galeria .galeria-imagens");
+                galeriaContainer.innerHTML = "";
+                info.galeria.forEach(imageSrc => {
+                    const imgElement = document.createElement("img");
+                    imgElement.src = imageSrc;
+                    imgElement.alt = `Imagem de ${pacoteId}`;
+                    imgElement.classList.add("galeria-img");
+                    imgElement.onclick = () => aumentarImagem(imgElement);
+                    galeriaContainer.appendChild(imgElement);
+                });
+
+                // Preenche a descrição da cidade
+                const descricaoCidade = document.getElementById("descricao-cidade");
+                descricaoCidade.querySelector("p").textContent = info.descricao;
+
+                // Preenche as atividades nas proximidades
+                const proximidadesList = document.querySelector("#proximidades ul");
+                proximidadesList.innerHTML = "";
+                info.proximidades.forEach(activity => {
+                    const li = document.createElement("li");
+                    li.textContent = activity;
+                    proximidadesList.appendChild(li);
+                });
+
+                // Exibe o modal
+                modal.style.display = "block";
+            });
+        });
+
+        // Fecha o modal ao clicar no botão de fechar
+        closeModal.addEventListener('click', () => {
+            modal.style.display = "none";
+        });
+
+        // Fecha o modal ao clicar fora do conteúdo do modal
+        window.addEventListener('click', (event) => {
+            if (event.target === modal) {
+                modal.style.display = "none";
+            }
+        });
+
+        // Variável global para rastrear o índice da imagem atual
+        let currentImageIndex = 0;
+        let currentImageList = [];
+
+        // Função para ampliar imagens com navegação
+        function aumentarImagem(img) {
+
+        // Atualiza a lista de imagens e o índice atual
+        const galeria = img.parentElement.querySelectorAll(".galeria-img");
+        currentImageList = Array.from(galeria);
+        currentImageIndex = Array.from(galeria).indexOf(img);
+
+        // Cria o modal para exibir a imagem
+        const modal = document.createElement("div");
+            modal.id = "imagem-ampliada-modal";
+            modal.style.position = "fixed";
+            modal.style.top = "0";
+            modal.style.left = "0";
+            modal.style.width = "100%";
+            modal.style.height = "100%";
+            modal.style.backgroundColor = "rgba(0, 0, 0, 0.7)";
+            modal.style.display = "flex";
+            modal.style.alignItems = "center";
+            modal.style.justifyContent = "center";
+            modal.style.zIndex = "1000";  // Garantir que o modal fique acima das imagens
+
+        // Cria a imagem ampliada
+        const imgElement = document.createElement("img");
+            imgElement.src = img.src;
+            imgElement.style.maxWidth = "90%";
+            imgElement.style.maxHeight = "90%";
+            imgElement.style.objectFit = "contain";
+            modal.appendChild(imgElement);
+
+        // Cria botões de navegação
+        const prevButton = document.createElement("button");
+            prevButton.textContent = "◀";
+            prevButton.style.position = "absolute";
+            prevButton.style.left = "10px";
+            prevButton.style.fontSize = "24px";
+            prevButton.style.color = "white";
+            prevButton.style.backgroundColor = "transparent";
+            prevButton.style.border = "none";
+            prevButton.style.cursor = "pointer";
+            prevButton.onclick = (e) => {
+                e.stopPropagation(); // Evita fechar o modal ao clicar no botão
+                navigateImage(-1, imgElement);
+        };
+
+        const nextButton = document.createElement("button");
+            nextButton.textContent = "▶";
+            nextButton.style.position = "absolute";
+            nextButton.style.right = "10px";
+            nextButton.style.fontSize = "24px";
+            nextButton.style.color = "white";
+            nextButton.style.backgroundColor = "transparent";
+            nextButton.style.border = "none";
+            nextButton.style.cursor = "pointer";
+            nextButton.onclick = (e) => {
+                e.stopPropagation(); // Evita fechar o modal ao clicar no botão
+                navigateImage(1, imgElement);
+        };
+
+        modal.appendChild(prevButton);
+        modal.appendChild(nextButton);
+
+        // Adiciona o modal ao corpo da página
+        document.body.appendChild(modal);
+
+        // Fecha o modal ao clicar fora da imagem ampliada
+        modal.onclick = function (e) {
+            if (e.target === modal) { // Verifica se clicou fora da imagem
+                document.body.removeChild(modal);
+            }
+        };
+    }
+
+        // Função para navegar entre as imagens
+        function navigateImage(direction, imgElement) {
+            currentImageIndex = (currentImageIndex + direction + currentImageList.length) % currentImageList.length;
+            imgElement.src = currentImageList[currentImageIndex].src;
+    }
+    </script>
+</body>
+</html>

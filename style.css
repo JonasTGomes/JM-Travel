@@ -1,0 +1,545 @@
+/* Importar font - Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap');
+
+/* Asterisco para se aplicar a todo o documento, basicamente setar as box para terem todas o mesmo tamanho */
+* {
+    box-sizing: border-box;
+  }
+
+/*------------ NavBar - Header -------------*/
+body {
+    margin: 0;
+    font-family: "Poppins", serif;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none; /* tirar os undelines dos a's */
+    color: inherit; /* cor da hiperligação */
+}
+
+button {
+    border-radius: 8px; /* arredondar o button */
+    font-weight: bold; /* Texto do button a negrito */
+    background: #1D61DD; /* Usando as cores de estudo que meti no Figma */
+    color: white; /* letras a branco */
+    padding: 10px 15px; 
+    border: 0; /* sem bordinha */
+    font-family: "Poppins", serif;
+}
+
+header {
+    position: relative; /* Garantir que o conteúdo do cabeçalho fique sobre o vídeo */
+    height: calc(100vh - 150px); /* Altura da tela, com o espaço do topo removido */
+}
+
+#background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Faz o vídeo cobrir todo o espaço do header sem distorcer */
+    z-index: -1; /* Coloca o vídeo atrás do conteúdo do cabeçalho */
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    position: relative; /* Para garantir que o nav fique acima do vídeo */
+    z-index: 1;
+    background-color: white;
+}
+
+header nav p {
+    font-weight: bold;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+}
+
+header nav ul li {
+    margin: 0 15px;
+}
+
+.header-content {
+    text-align: center;
+    max-width: 400px;
+    margin: 150px auto;
+    position: relative; /* Fica acima do vídeo */
+    z-index: 1;
+    font-weight: bold; /* negrito */
+}
+
+.header-content h1 {
+    margin-bottom: 10px;
+    font-size: 60px;
+}
+/* ---------------Pacotes de Viagens-------------- */
+.pacotes {
+    background: white;
+    /* height: 500px; */
+    padding: 15px;
+}
+
+.pacotes .pacotes-cards { /* Uma class só para alinhar as cards */
+    display: flex;
+    margin: auto;
+    max-width: 950px; /* largura maxima das cards, por questões de responsividade */
+    flex-wrap: wrap; /* caso a tela diminua as cards não se amontuam */
+    justify-content: center; /* Responsividade */
+}
+
+.pacotes .pacotes-title { /* Uma class só para alinhar as cards */
+    text-align: center;
+    width: 100%; /* para o h1 ocupar a "tela toda" */
+    margin: 25px 0;
+}
+
+.pacotes .card {
+    width: 250px; /* largura da card */
+    height: 350px; /* altura da card */
+    margin: 25px; /* para as cards não ficarem tão pegadas */
+    background: white;
+    border-radius: 24px 0 0 0 0; /* arrendondar as cards */
+    position: relative; /* As tags vão ser relativas á posição da card */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transição suave para o efeito de hover */
+}
+
+.pacotes .card:hover {
+    transform: scale(1.05); /* Aumenta um pouco o tamanho da card */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Aplica uma sombra ao redor da card */
+}
+
+.pacotes .card-image {
+    width: 250px; /* largura da imagem da card */
+    height: 200px; /* altura da imagem da card */
+    border-radius: 24px 0 0 0; /* arrendondar as imagens das cards */
+    object-fit: cover; /* para a imagem não ficar estranha, uma vez que tem uma resolução muito maior que a card, basicamente conter/ajustar a imagem  */
+}
+
+.pacotes .card-content {
+    padding: 0 15px; /* top/bot e lados */
+}
+
+.pacotes .card-content ul {
+    list-style: none; /* retirar a enumeração da lista */
+    display: flex; /* items flex */
+    flex-direction: column; /* desta vez items em coluna e não alinhados como por exemplo acontece no menu */
+    padding: 0;
+}
+
+.pacotes .card-content ul li {
+    font-size: 10px; /* Tamanho da letra */
+    display: flex; /* deixar items um ao lado do outro */
+    align-items: center; /* alinhamento vertical */
+    margin: 3px 0; 
+    color: grey;
+    font-weight: bold;
+}
+
+.pacotes .card-content li svg { /* icons são svg e estão contidos dentro do li */
+    margin-right: 10px;
+    width: 16px;
+    height: 16px;
+}
+
+.pacotes .card-content h1 {
+    font-size: 16px;
+}
+
+.pacotes .card .card-tag-top { /* Promoção */
+    position: absolute;
+    right: 0; /* Mandar a tag para a direita */
+    background: orange;
+    padding: 5px 10px; /* Top/BOt, Lados */
+    border-radius: 8px 0 0 8px; /* Top/Right/BOt/left */
+    top: 15px;
+}
+
+.pacotes .card .card-tag-bottom {
+    position: absolute;
+    left: 0; /* Mandar a tag para a esquerda */
+    background: #1D61DD;
+    padding: 5px 10px; /* Top/BOt, Lados */
+    border-radius: 0 8px 8px 0; /* Top/Right/BOt/left */
+    top: 160px; /* Ajustar a posição da tag para não ficar no meio da card */
+}
+
+.pacotes .card .card-tag p { /* Ficar só com uma classe que vai servir para 2 */
+    margin: 0; /* Só para o p não ter uma margem tão grande */
+    font-size: 12px;  
+    color: white;
+    font-weight: bold;
+}
+
+/*---------------Serviços-------------*/
+.servicos {
+    padding: 15px;
+    background: #e1e8f7;
+}
+
+.servicos .servicos-title {
+    margin: 35px 0;
+    text-align: center; /* alinhar título ao centro */
+}
+
+.servicos .servicos-cards {
+    display: flex; /* para as cards ficarem umas ao lado das outras */
+    max-width: 950px; /* dar-lhe uma largura máxima */
+    /* margin-top: 25px; /* margem entre título e cards, não deu porque já tinha ali um margin auto */
+    padding-top: 25px;
+    margin: auto; /* porque na direita tinha muito mais margem que na esquerda */
+    justify-content: center; /* alinhar ao centro */
+    flex-wrap: wrap; /* responsividade */
+}
+
+.servicos .card {
+    width: 250px; /* largura da card */
+    display: flex;
+    flex-direction: column; /* ao inves de ficar tudo em row, pretende-se que fique em coluna */
+    justify-content: center; /* centrar conteúdo da card */
+    align-items: center; /* tive que usar justify e align não sei porquê mas funcionou */
+    margin: 0 20px; /* por questões de responsividade tive de add uma margin ao invés de usar só um justify content */
+}
+
+.servicos .card svg { /* icones serviços */
+    width: 60px;
+    height: 60px;
+    margin: 50px 0;
+    transition: all 1s; /* faz com que quando o rato passa tenha uma transição de 1s para a cor */
+}
+
+.servicos .card svg:hover { /* animaçãozinha quando passa com o rato por cima */
+    stroke: #1D61DD; /* cor da animação */
+    transform: scale(1.1); /* "amplia" o button */
+}
+
+.servicos .card h3 {
+    font-weight: bold; /* negrito = strong */
+}
+
+.servicos .card p {
+    color: grey; /* cor da letra */
+    font-size: 10px; /* tamnho da letra */
+    text-align: center; /* texto alinhado */
+}
+
+.servicos .card .card-content { /* class criada por causa do texto na card não ter ficado homogeneo nas 3 cards */
+    text-align: center; /* alinhar texto ao centro */
+    height: 180px; /* altura do container do texto, por mais que haja textos com diferentes tamanhos vai tudo ficar do mesmo tamanho  */
+}
+
+.servicos button {
+    background: #1D61DD;
+}
+
+/*-------------Contactos-Mapa-------------*/
+.contacto {
+    background: #e1e8f7;
+    padding: 60px 20%;
+    position: relative; /* permite o posicionamento absoluto dos filhos */
+}
+
+.contacto .contacto-card {
+    position: absolute; /* para o card ficar sobre o mapa */
+    width: 350px; /* largura do form */
+    height: 300px; /* altura do form */
+    background: white;
+    z-index: 99; /* para garantir que o card fique acima do mapa */
+
+    border-radius: 8px; /* bordas arredondadas */
+    box-shadow: 0 1px 6px 0 rgba(32, 33, 36, .28); /* sombra para efeito de elevação */
+
+    /* Posicionamento do card à direita sobre o mapa */
+    top: 50%; /* coloca o card verticalmente no meio */
+    right: 5%; /* move o card para o lado direito */
+    transform: translateY(-50%); /* centraliza o card verticalmente */
+    
+    text-align: center; /* centraliza o texto */
+    display: flex;
+    flex-direction: column; /* conteúdo do card organizado em coluna */
+    justify-content: center; /* alinha o conteúdo do card verticalmente */
+}
+
+.contacto .contacto-card h1 {
+    padding-left: 50px; /* espaçamento à esquerda */
+    text-align: left; /* título alinhado à esquerda */
+}
+
+.contacto .contacto-card li {
+    font-size: 10px; /* tamanho da fonte */
+    font-weight: bold; /* negrito */
+    color: grey; /* cor da fonte */
+    display: flex; /* alinha os itens em linha */
+    align-items: center; /* centraliza verticalmente */
+}
+
+.contacto .contacto-card li svg { /* ajusta o tamanho dos ícones */
+    margin: 10px; /* espaçamento */
+    width: 16px; /* tamanho dos ícones */
+}
+
+
+/*-------------Rodapé-------------*/
+.rodape {
+    background-color: white; 
+    color: grey; /* Cor da letra */
+    padding: 20px; /* Espaçamento */
+    display: flex; /* Alinha os itens em linha */
+    justify-content: space-around; /* este deu problemas :(, anteriormente space-between tive que passar para around o between dava espaço demais entre os 2 h3 */
+    align-items: flex-start; /* Alinha os itens a começar no topo */
+    flex-wrap: wrap; /* Permite que os itens quebrem a linha se necessário, basicamente permite ou nao transbordamento por ex num container */
+}
+
+.rodape div {
+    display: flex; /* alinha os items uns ao seguir aos outros */
+    flex-direction: column; /* Mostra os itens em coluna */
+    margin-right: 20px; /* Margem direita */
+}
+
+.rodape h3 {
+    margin: 0 0 10px 0; /* Adiciona margem abaixo do título */
+    text-align: left; /* Alinha o título à esquerda */
+}
+
+.quick-links ul,
+.social-media ul {
+    list-style: none; /* Remove os pontinhos da lista */
+    padding: 0; /* Remove o espaçamento */
+}
+
+.quick-links li,
+.social-media li {
+    margin: 5px 0; /* TOP/boT e lados */
+}
+
+.quick-links a,
+.social-media a {
+    color: grey; /* Cor do texto */
+    text-decoration: none; /* Remove as hiperligações, basicamente o <u> */
+}
+
+.social-media a img {
+    width: 24px; /* Largura dos svgs */
+    height: 24px; /* Altura dos svgs, honestamente nem sei porque dei o nome de img, podia simplesmente dar svg como nos outros  */
+    margin: 0 10px; /* Margem entre os svgs */
+}
+
+.copyright {
+    flex-basis: 100%; /* basicamente define um tamanho base, normalmente é util para conteiners que sejam menores e basica o flex é "empacotado" dentro do tamanho disponivel, de modo a não transbordar */
+    text-align: center;
+    margin-top: 20px; /* Margem de cima */
+}
+
+/*----------------Modal-----------------*/
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 30px;
+    border: 1px solid #888;
+    width: 40%;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.form-group {
+    width: 100%;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+label {
+    margin-bottom: 5px;
+    font-size: 16px;
+    color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    font-size: 18px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+.close-btn {
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Galeria Modal */
+#mini-galeria .galeria-imagens {
+    display: flex;
+    gap: 20px;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+}
+
+#mini-galeria .galeria-img {
+    width: 120px; /* largura das imagens 130px é o maximo senão sai fora do modal */
+    height: 120px; /* altura das imagens */
+    object-fit: cover;
+    cursor: pointer;
+}
+
+#mini-galeria .galeria-img:hover {
+    opacity: 0.8;
+}
+
+/* responsividade */
+
+/* Responsividade do mapa */
+#map {
+    position: relative;
+    width: 100%; /* Garante que o mapa ocupe 100% da largura disponível */
+    height: 0;
+    padding-bottom: 56.25%; /* Proporção 16:9 (altura/largura = 9/16 = 0.5625) */
+    background: #e0e0e0; /* Cor de fundo para visualização, pode ser removido se preferir */
+    margin-bottom: 20px; /* Ajuste opcional de espaçamento inferior */
+}
+
+#map iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%; /* Garante que o iframe ocupe toda a largura */
+    height: 100%; /* Garante que o iframe ocupe toda a altura */
+    border: none; /* Remove a borda do iframe */
+}
+
+/* Responsividade para telas maiores e o mapa */
+@media (max-width: 950px) {
+    .contacto {
+        padding: 60px 0; /* Ajusta o padding devido ao mapa em telas menores */
+    }
+
+    .contacto .contacto-card {
+        left: 40px; /* Ajusta a posição do card de contato */
+    }
+
+    /* Ajustes para o mapa */
+    #map {
+        width: 100%; /* Garante que o mapa ocupe 100% da largura */
+        padding-bottom: 56.25%; /* Mantém a proporção 16:9 */
+    }
+}
+
+/* Responsividade para smartphones */
+@media (max-width: 800px) {
+    .contacto {
+        padding: 60px 0; /* Ajusta o padding devido ao mapa */
+    }
+
+    .contacto .contacto-card {
+        position: static; /* Coloca a card de contacto na posição padrão */
+        margin: 40px auto; /* Alinha a card de contacto ao centro */
+    }
+
+    /* Ajustes para o mapa */
+    #map {
+        width: 100%; /* Garante que o mapa ocupe toda a largura */
+        padding-bottom: 56.25%; /* Proporção de 16:9 */
+    }
+}
+
+/* Responsividade para dispositivos com tela muito pequena */
+@media (max-width: 480px) {
+    body {
+        margin-bottom: 55px; /* Evita que o conteúdo ultrapasse o menu fixo */
+    }
+
+    /* Menu fixo no fundo da tela */
+    header nav ul {
+        position: fixed; /* Posição Fixa */
+        bottom: 0; 
+        left: 0; 
+        width: 100%; /* largura 100% como lh indiquei no iframe do html */
+        margin: 0;
+        padding: 0;
+        z-index: 99; /* Coloca o menu acima do conteúdo */
+        font-weight: bold; /* Negrito */
+        background: #1D61DD; /* Cor de fundo de acordo com o estudo d cor no figma */
+        color: white; /* cor da letra */
+        height: 55px; /* altura */
+        display: flex; /* Elementos alinhados um a seguir ao outro */
+        justify-content: space-between; /* Conteudo ajustado com espaço entre ele */
+        align-items: center; /* Conteudo alinhado ao centrooooooooo */
+    }
+
+    /* Centraliza o texto no menu */
+    header nav p {
+        width: 100%; /* largura do parágrafo */
+        text-align: center; /* texto alinhado ao centro */
+    }
+
+    /* Ajustes para o mapa */
+    #map {
+        width: 100%;
+        padding-bottom: 56.25%; /* Proporção de 16:9, deu trabalho ein */
+    }
+}

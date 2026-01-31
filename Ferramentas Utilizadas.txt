@@ -1,0 +1,12 @@
+Figma - Estudo do Layout do Website.
+Pinterest - Retirar ideias, brainstorming
+Notion - Backbone e estruturação de ideias
+VsCode - Wizarding and coding
+Color Palete (Coolors) - Estudo de cores apropriadas para o website
+Unsplash - Fotos sem direitos de autor
+
+Ajudas Código:
+ChatGPT
+Stack Overflow: Media Queries para responsividade, header image cover
+Feather Icons: Icons do Website
+Github
